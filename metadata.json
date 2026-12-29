@@ -1,0 +1,6 @@
+{
+  "name": "محاكي فني التبريد والتكييف",
+  "description": "لعبة محاكاة ثلاثية الأبعاد واقعية لتعلم وصيانة المكيفات المنزلية، الثلاجات، غرف التبريد، وتكييف السيارات بخطوات وأدوات وقياسات حقيقية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

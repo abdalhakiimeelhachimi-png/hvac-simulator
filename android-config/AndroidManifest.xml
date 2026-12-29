@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.hvactech.simulator">
+
+    <!-- Mandatory Internet & Network State permissions for AdMob & online-only enforcement -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <application
+        android:label="محاكي فني التبريد والتكييف"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:hardwareAccelerated="true"
+        android:usesCleartextTraffic="false"
+        android:theme="@style/AppTheme">
+
+        <!-- Real Google AdMob Application ID (exact ID, do not replace with test ID) -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-8272208352234586~5642322722" />
+
+        <!-- Real AdMob Ad Unit References for packaging -->
+        <meta-data
+            android:name="com.hvactech.simulator.ADMOB_BANNER_ID"
+            android:value="ca-app-pub-8272208352234586/2633016009" />
+        <meta-data
+            android:name="com.hvactech.simulator.ADMOB_INTERSTITIAL_ID"
+            android:value="ca-app-pub-8272208352234586/5474801769" />
+        <meta-data
+            android:name="com.hvactech.simulator.ADMOB_REWARDED_ID"
+            android:value="ca-app-pub-8272208352234586/3153916873" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|locale|smallestScreenSize|screenLayout|uiMode"
+            android:screenOrientation="portrait"
+            android:launchMode="singleTask">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
